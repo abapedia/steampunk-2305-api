@@ -8,6 +8,7 @@
     <DATATYPE>DEC</DATATYPE>
     <LENG>000021</LENG>
     <OUTPUTLEN>000027</OUTPUTLEN>
+    <DECIMALS>000007</DECIMALS>
     <DDTEXT>XSD-Zeitpunkt (UTC): yyyy-mm-ddThh:mm:ss.mmmuuunZ  [ext.]</DDTEXT>
    </DD01V>
   </asx:values>

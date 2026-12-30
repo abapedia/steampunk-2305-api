@@ -8,6 +8,7 @@
     <DATATYPE>DEC</DATATYPE>
     <LENG>000021</LENG>
     <OUTPUTLEN>000027</OUTPUTLEN>
+    <DECIMALS>000007</DECIMALS>
     <DDTEXT>UTC-Zeitstempel in Langform (JJJJMMTThhmmss,mmmuuun)</DDTEXT>
    </DD01V>
   </asx:values>
